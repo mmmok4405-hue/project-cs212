@@ -1,0 +1,38 @@
+CS212 - Hotel Room Allocation - Testing Table (all 28 menu options)
+Actual results are copied from the screenshots in Screenshots/ and from sample_output.txt.
+
+Opt | Name                      | Input                | Expected                         | Actual output                                   | Screenshot / source                  | Outcome
+0   | Exit                      | 0                    | Program ends                     | Exit                                            | 06_exit.png                          | Pass
+1   | Add Room                  | 1, room 100          | Room added                       | Room Added                                      | 01_add_room.png                      | Pass
+2   | Display Rooms             | 2                    | Rooms listed                     | Room: 100 Available                             | 04_display_rooms.png                 | Pass
+3   | Check-in                  | 3, ID 1, mokhtar     | Guest gets a free room           | mokhtar checked in to room 100                  | 02_check_in_waiting.png              | Pass
+3b  | Check-in, no room         | run 1 input          | Guest goes to waiting queue      | No room available. Nour is waiting.             | sample_output.txt (run 1)            | Pass
+4   | Check-out                 | 4, ID 1              | Room freed                       | mokhtar checked out from room 100               | 03_check_out.png                     | Pass
+5   | Find Reservation (BST)    | 5, ID 1              | Reservation shown                | ID: 1 / Guest: mokhtar / Room: 100              | 07_find_reservation.png              | Pass
+5b  | Find, not found           | 5, ID 20 (deleted)   | Not-found message                | Reservation not found.                          | sample_output.txt (run 1)            | Pass
+6   | Display All Reservations  | 6                    | All reservations                 | ID: 1 | Guest: mokhtar | Room: 100              | 08_display_all_reservations.png      | Pass
+7   | Display Waiting Queue     | 7 (empty queue)     | Safe message                     | No guests are waiting                           | 09_display_waiting_queue_empty.png   | Pass
+8   | Display Recent Changes    | 8                    | Latest action                    | Check-in done                                   | 10_recent_changes.png                | Pass
+9   | Pop last change           | 9                    | Last change removed              | Removed from recent changes: Check-in done      | 11_pop_recent_change.png             | Pass
+10  | Delete Room               | 10, room 100         | Room deleted                     | Room Deleted                                    | 05_delete_room.png                   | Pass
+11  | Sort Rooms                | 11                   | Rooms sorted                     | List Sorted (run 1); not visible in screenshot  | 12_sort_rooms.png                    | Retake screenshot
+12  | Inorder                   | 12                   | Sorted by ID                     | ID: 1 | Guest: mokhtar | Room: 100              | 13_inorder_traversal.png             | Pass
+13  | Preorder                  | 13                   | Preorder keys                    | 1                                               | 14_preorder.png                      | Pass
+14  | Postorder                 | 14                   | Postorder keys                   | 1                                               | 15_postorder.png                     | Pass
+15  | Stack Size                | 15                   | Current size                     | Stack Size: 0                                   | 16_stack_size.png                    | Pass
+16  | Queue Size                | 16                   | Current size                     | Queue Size: 0                                   | 17_queue_size.png                    | Pass
+17  | Stack is Empty?           | 17                   | Yes                              | Stack is Empty                                  | 18_stack_empty.png                   | Pass
+18  | Stack is Full?            | 18                   | No                               | Stack is Not Full                               | 19_stack_full.png                    | Pass
+19  | Queue is Empty?           | 19                   | Yes                              | Queue is Empty                                  | 20_queue_empty_check.png             | Pass
+20  | Queue is Full?            | 20                   | No                               | Queue is Not Full                               | 21_queue_full_check.png              | Pass
+21  | Peek Front (empty)        | 21                   | Safe message                     | Queue is Empty                                  | 22_peek_front.png                    | Pass
+22  | Peek Rear (empty)         | 22                   | Safe message                     | Queue is Empty                                  | 23_peek_rear.png                     | Pass
+23  | Display Stack (empty)     | 23                   | Safe message                     | No recent changes                               | 24_display_stack.png                 | Pass
+24  | Display Queue (empty)     | 24                   | Safe message                     | No guests are waiting                           | 25_display_queue.png                 | Pass
+25  | Pop Stack (empty)         | 25                   | Safe message                     | Stack is Empty                                  | 26_pop_stack.png                     | Pass
+26  | Dequeue (empty)           | 26                   | Safe message                     | Queue is Empty                                  | 27_dequeue.png                       | Pass
+27  | Delete Reservation        | 27, ID 1             | Reservation deleted              | Reservation deleted.                            | 28_delete_reservation.png            | Pass
+--  | Invalid choice            | 99                   | Error message, no crash          | Invalid Choice                                  | sample_output.txt (run 1)            | Pass
+
+Options 21-23 and 25-26 with data (non-empty cases) are in sample_output.txt run 1.
+Note: sample_input_2.txt order is reconstructed from the screenshot order; run it to confirm.

@@ -1,0 +1,93 @@
+Output of:  ./hotel < Tests/sample_input.txt
+(The 27-line menu that the program prints before every prompt is left out here to keep the file short.)
+
+Room Number: Room Added
+Room Number: Room Added
+Room Number: Room Added
+Room: 103 Available
+Room: 101 Available
+Room: 102 Available
+List Sorted
+Room: 101 Available
+Room: 102 Available
+Room: 103 Available
+Reservation ID: Guest name: Sara checked in to room 101
+Reservation ID: Guest name: Omar checked in to room 102
+Reservation ID: Guest name: Ali checked in to room 103
+Reservation ID: Guest name: No room available. Nour is waiting.
+Reservation ID: Guest name: No room available. Hana is waiting.
+Waiting guests: Nour Hana
+Front: Nour
+Rear: Hana
+ID: 10 | Guest: Sara | Room: 101
+ID: 20 | Guest: Omar | Room: 102
+ID: 30 | Guest: Ali | Room: 103
+Inorder Traversal:
+ID: 10 | Guest: Sara | Room: 101
+ID: 20 | Guest: Omar | Room: 102
+ID: 30 | Guest: Ali | Room: 103
+Preorder Traversal:
+10 20 30
+Postorder Traversal:
+30 20 10
+Reservation ID: Sara checked out from room 101
+Room 101 given to waiting guest: Nour
+Reservation ID: ID: 10
+Guest: Nour
+Room: 101
+Waiting guests: Hana
+Waiting guest got the room
+Check-out done
+Guest added to waiting queue
+Guest added to waiting queue
+Check-in done
+Check-in done
+Check-in done
+Stack Size: 7
+Queue Size: 1
+Removed from waiting queue: Hana
+No guests are waiting
+Reservation ID: Reservation deleted.
+Reservation ID: Reservation not found.
+Invalid Choice
+Exit
+
+==================================================================
+RUN 2 (added): ./hotel < Tests/sample_input_2.txt
+Adds the options that run 1 did not show (8, 9, 10, 17, 18, 19, 20, 24, 25)
+and the empty-state outputs (15-16, 21-23, 26). Menu lines omitted as above.
+Results are taken from the execution screenshots (file names in brackets).
+==================================================================
+
+Room Number: Room Added                                   [01_add_room]
+Room: 100 Available                                       [04_display_rooms]
+Reservation ID: Guest name: mokhtar checked in to room 100 [02_check_in_waiting]
+Reservation ID: ID: 1                                     [07_find_reservation]
+Guest: mokhtar
+Room: 100
+ID: 1 | Guest: mokhtar | Room: 100                        [08_display_all_reservations]
+No guests are waiting                                     [09_display_waiting_queue_empty]
+Check-in done                                             [10_recent_changes]
+Removed from recent changes: Check-in done                [11_pop_recent_change]
+Room Number: Room Deleted                                 [05_delete_room]
+List Sorted                                               [12_sort_rooms - output line not visible in screenshot; same message as run 1]
+Inorder Traversal:                                        [13_inorder_traversal]
+ID: 1 | Guest: mokhtar | Room: 100
+Preorder Traversal:                                       [14_preorder]
+1
+Postorder Traversal:                                      [15_postorder]
+1
+Stack Size: 0                                             [16_stack_size]
+Queue Size: 0                                             [17_queue_size]
+Stack is Empty                                            [18_stack_empty]
+Stack is Not Full                                         [19_stack_full]
+Queue is Empty                                            [20_queue_empty_check]
+Queue is Not Full                                         [21_queue_full_check]
+Queue is Empty                                            [22_peek_front]
+Queue is Empty                                            [23_peek_rear]
+No recent changes                                         [24_display_stack]
+No guests are waiting                                     [25_display_queue]
+Stack is Empty                                            [26_pop_stack]
+Queue is Empty                                            [27_dequeue]
+Reservation ID: Reservation deleted.                      [28_delete_reservation]
+Exit                                                      [06_exit]
